@@ -62,8 +62,8 @@ If there are multiple versions of the texture that have the same name but differ
 > replace that texture. You can pick which texture it uses by providing multiple different ones with sizes. If none of the sizes match
 > then HUDReplacer will use file without explicit sizes, or, if that doesn't exist, the largest sized texture.
 >
-> If the texture you care about is only present in a specific scene then you can use `onScene` to only replace that texture only within
-> that scene. Scene specific overrides are not considered in other scenes.
+> If the texture you care about is only present in a specific scene then you can use `onScene` to only replace that texture for that
+> scene. Scene specific overrides are not considered in other scenes.
 
 ## Debug Mode Keybinds
 * **Q** - Reload all replaced textures.
