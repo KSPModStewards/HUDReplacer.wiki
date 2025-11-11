@@ -34,6 +34,7 @@ The options are:
 
 ## Example Texture Modding
 Let's say we want to replace the texture for the Admin building in the KSC sidebar:
+
 <img width="128" height="135" alt="68747470733a2f2f692e696d6775722e636f6d2f4b777a666e5a4e2e706e67" src="https://github.com/user-attachments/assets/d386c4d5-d0e2-4abd-935c-2deab6d130c3" />
 
 To enable developer features, drop the following ModuleManager patch in a `.cfg` file somewhere in your GameData directory:
